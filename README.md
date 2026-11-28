@@ -27,7 +27,7 @@ LinkedIn must approve an app before it can post. Create one at https://www.linke
 <!-- START OF JOB LISTINGS -->
 # Visa sponsorship jobs
 
-Updated on 2026-11-27 15:45:56 UTC
+Updated on 2026-11-28 14:42:44 UTC
 
 - Listings: **51**
 - Sponsorship evidence confirmed: **43**
@@ -49,7 +49,7 @@ Apply links are employer or ATS URLs. Competitor boards are not used.
 | Senior Data Science Engineer / Senior Machine Learning Engineer (Applied Insights) | PayPay | Tokyo, Japan | 2026-10-14T12:00:00Z | confirmed | [Apply](https://grnh.se/3apwasyz4us) |
 | Safeguards Enforcement Analyst, Targeting, Tracking & Surveillance | Anthropic | San Francisco, CA, United States | 2026-11-25T01:42:41Z | confirmed | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5494145008) |
 | Associate Product Designer - Wealth building and Lending | N26 | Barcelona, Spain | 2026-11-25T09:09:11Z | confirmed | [Apply](https://n26.com/en-eu/careers/positions/8355849?gh_jid=8355849) |
-| Senior Backend Engineer | Monzo | London, United Kingdom | 2026-11-25T10:51:09Z | confirmed | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8392368) |
+| Senior Backend Engineer | Monzo | Remote, Cardiff, United Kingdom | 2026-11-25T10:51:09Z | confirmed | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8392368) |
 | Senior LLM Engineer | Multiverse Computing | Barcelona, Spain | 2026-11-03T12:00:00Z | confirmed | [Apply](https://multiversecomputing.teamtailor.com/jobs/8657602-senior-llm-engineer?promotion=2277939-trackable-share-link-relocate-me) |
 | Staff AI Engineer - Agentic Shopping | Picnic | Amsterdam, Netherlands | 2026-10-08T12:00:00Z | confirmed | [Apply](https://jobs.picnic.app/nl/vacancies?gh_jid=8179444) |
 | Manager, Compliance & Regulatory Operations | Anthropic | New York, NY, United States | 2026-11-24T22:57:35Z | confirmed | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5489900008) |
@@ -75,14 +75,15 @@ Apply links are employer or ATS URLs. Competitor boards are not used.
 | Head of Compliance Advisory - Payments and Mobile, (12 month fixed term contract) | Monzo | Remote, Cardiff, United Kingdom | 2026-11-26T14:26:59Z | likely | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8419136) |
 | Software Engineer, Model-to-Product Behavior Engineering | Anthropic | San Francisco, CA, United States | 2026-11-23T14:45:28Z | confirmed | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5487188008) |
 | Compliance and Prevention Associate (Complaints Management) (Fluent German) | N26 | Berlin, Germany | 2026-11-03T12:52:47Z | confirmed | [Apply](https://n26.com/en-eu/careers/positions/8349423?gh_jid=8349423) |
-| Social Content Manager | Monzo | Remote, Cardiff, United Kingdom | 2026-11-26T13:52:52Z | likely | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8414122) |
+| Senior Software Engineer | Monzo | Barcelona, Spain | 2026-11-25T12:05:03Z | likely | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8392754) |
 | Program Manager, Cloud Partners | Anthropic | San Francisco, CA, United States | 2026-11-22T19:46:05Z | confirmed | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5491573008) |
 | Complaints Project Manager - Fluent German | N26 | Berlin, Germany | 2026-10-30T14:51:55Z | confirmed | [Apply](https://n26.com/en-eu/careers/positions/8336867?gh_jid=8336867) |
-| Creator Marketing Executive | Monzo | Remote, Cardiff, United Kingdom | 2026-11-26T13:50:40Z | likely | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8414096) |
+| Strategy & Operations Manager | Monzo | Dublin, Ireland | 2026-11-23T15:46:51Z | likely | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8411444) |
 | Head of Campaign Operations | Anthropic | San Francisco, CA, United States | 2026-11-22T19:40:48Z | confirmed | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5491578008) |
 
 _Showing 40 of 51. The full catalog is `data/latest-jobs.json`._
 <!-- END OF JOB LISTINGS -->
+
 
 
 
