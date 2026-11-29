@@ -27,7 +27,7 @@ LinkedIn must approve an app before it can post. Create one at https://www.linke
 <!-- START OF JOB LISTINGS -->
 # Visa sponsorship jobs
 
-Updated on 2026-11-28 14:42:44 UTC
+Updated on 2026-11-29 14:42:24 UTC
 
 - Listings: **51**
 - Sponsorship evidence confirmed: **43**
@@ -83,6 +83,7 @@ Apply links are employer or ATS URLs. Competitor boards are not used.
 
 _Showing 40 of 51. The full catalog is `data/latest-jobs.json`._
 <!-- END OF JOB LISTINGS -->
+
 
 
 
