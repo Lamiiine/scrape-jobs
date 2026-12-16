@@ -27,62 +27,63 @@ LinkedIn must approve an app before it can post. Create one at https://www.linke
 <!-- START OF JOB LISTINGS -->
 # Visa sponsorship jobs
 
-Updated on 2026-12-16 01:42:57 UTC
+Updated on 2026-12-16 16:28:03 UTC
 
-- Listings: **54**
-- Sponsorship evidence confirmed: **46**
+- Listings: **50**
+- Sponsorship evidence confirmed: **42**
 - Sponsorship evidence likely (known sponsor list): **8**
 - With a salary range: **20**
-- With relocation assistance in the posting: **25**
+- With relocation assistance in the posting: **21**
 
 Only jobs with `sponsorship_evidence` of `confirmed` or `likely` are included.
 Apply links are employer or ATS URLs. Competitor boards are not used.
 
 | Title | Company | Location | Posted | Evidence | Apply |
 |-------|---------|----------|--------|----------|-------|
-| SOX and Internal Audit Lead, IT | Anthropic | US, United States | 2026-12-15T23:27:54Z | confirmed | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5512137008) |
+| Business Value Advisor | Anthropic | US, United States | 2026-12-16T15:35:27Z | confirmed | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5503592008) |
+| ICT GRC – Risk & Compliance Manager | N26 | Berlin, Germany | 2026-12-16T14:29:38Z | confirmed | [Apply](https://n26.com/en-eu/careers/positions/8494459?gh_jid=8494459) |
 | Infrastructure / Platform Engineer | New Lantern | San Francisco, CA, United States | 2026-12-15T22:05:31Z | confirmed | [Apply](https://newlantern.ai/) |
-| Senior Fraud Risk Management Analyst | N26 | Berlin, Germany | 2026-12-15T15:59:17Z | confirmed | [Apply](https://n26.com/en-eu/careers/positions/8456811?gh_jid=8456811) |
 | Senior Credit Analyst, Credit Decisioning Platform | Monzo | Remote, London, United Kingdom | 2026-12-10T11:46:01Z | confirmed | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8472795) |
 | C++ Systems Engineer | Thunder Compute | San Francisco (Onsite) | 2026-12-02T17:31:31Z | confirmed | [Apply](https://www.thundercompute.com/) |
 | Legal Intern, Privacy | Airbnb | United States | 2026-12-02T01:26:51Z | confirmed | [Apply](https://careers.airbnb.com/positions/8431495?gh_jid=8431495) |
-| Senior Payment Partnerships Manager | Welltech | Limassol, Cyprus | 2026-11-17T12:00:00Z | confirmed | [Apply](https://jobs.ashbyhq.com/welltech/80cb9359-c30b-4e65-81da-81bc4408f9e3) |
-| Software Engineer (Java) - Warehouse Automation | Picnic | Amsterdam, Netherlands | 2026-11-09T12:00:00Z | confirmed | [Apply](https://grnh.se/cjadfxl61us) |
-| Senior LLM Engineer | Multiverse Computing | Barcelona, Spain | 2026-11-03T12:00:00Z | confirmed | [Apply](https://multiversecomputing.teamtailor.com/jobs/8657602-senior-llm-engineer?promotion=2277939-trackable-share-link-relocate-me) |
-| Director, State & Local Tax | Anthropic | US, United States | 2026-12-15T23:22:23Z | confirmed | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5511571008) |
-| AFC Analyst | N26 | Madrid, Spain | 2026-12-14T16:07:00Z | confirmed | [Apply](https://n26.com/en-eu/careers/positions/8473123?gh_jid=8473123) |
+| SOX and Internal Audit Lead, IT | Anthropic | US, United States | 2026-12-15T23:27:54Z | confirmed | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5512137008) |
+| Senior Fraud Risk Management Analyst | N26 | Berlin, Germany | 2026-12-15T15:59:17Z | confirmed | [Apply](https://n26.com/en-eu/careers/positions/8456811?gh_jid=8456811) |
 | Staff Backend Engineer | Monzo | London, United Kingdom | 2026-11-25T10:51:35Z | confirmed | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8392560) |
 | Legal Intern, General Counsel | Airbnb | United States | 2026-12-01T17:12:22Z | confirmed | [Apply](https://careers.airbnb.com/positions/8431597?gh_jid=8431597) |
-| Staff AI Engineer - Agentic Shopping | Picnic | Amsterdam, Netherlands | 2026-10-08T12:00:00Z | confirmed | [Apply](https://jobs.picnic.app/nl/vacancies?gh_jid=8179444) |
-| Legal Operations Engineer | Anthropic | US, United States | 2026-12-15T23:16:24Z | confirmed | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5510279008) |
-| Lead, Technology Strategy & Execution | N26 | Berlin, Germany | 2026-12-08T14:13:25Z | confirmed | [Apply](https://n26.com/en-eu/careers/positions/8463000?gh_jid=8463000) |
+| Director, State & Local Tax | Anthropic | US, United States | 2026-12-15T23:22:23Z | confirmed | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5511571008) |
+| AFC Analyst | N26 | Madrid, Spain | 2026-12-14T16:07:00Z | confirmed | [Apply](https://n26.com/en-eu/careers/positions/8473123?gh_jid=8473123) |
 | Senior Backend Engineer | Monzo | Remote, Cardiff, United Kingdom | 2026-11-25T10:51:09Z | confirmed | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8392368) |
 | Legal Intern, Tax | Airbnb | United States | 2026-12-01T07:45:00Z | confirmed | [Apply](https://careers.airbnb.com/positions/8360382?gh_jid=8360382) |
+| Legal Operations Engineer | Anthropic | US, United States | 2026-12-15T23:16:24Z | confirmed | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5510279008) |
+| Lead, Technology Strategy & Execution | N26 | Berlin, Germany | 2026-12-08T14:13:25Z | confirmed | [Apply](https://n26.com/en-eu/careers/positions/8463000?gh_jid=8463000) |
+| Data Director, Growth and Marketing | Monzo | Remote, Cardiff, United Kingdom | 2026-11-05T16:20:00Z | confirmed | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8336726) |
 | Scaled Enablement Program Manager | Anthropic | US, United States | 2026-12-15T20:55:21Z | confirmed | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5511483008) |
 | Head of Cloud & AI Risk | N26 | Berlin, Germany | 2026-12-07T10:23:06Z | confirmed | [Apply](https://n26.com/en-eu/careers/positions/8456143?gh_jid=8456143) |
-| Data Director, Growth and Marketing | Monzo | Remote, Cardiff, United Kingdom | 2026-11-05T16:20:00Z | confirmed | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8336726) |
+| Data Director, EU | Monzo | Remote, Barcelona, Spain | 2026-10-07T08:48:42Z | confirmed | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8258208) |
 | Program Manager, Equity Programs | Anthropic | US, United States | 2026-12-15T20:07:13Z | confirmed | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5509998008) |
 | Legal Counsel Banking Law & Litigation | N26 | Berlin, Germany | 2026-12-07T09:40:42Z | confirmed | [Apply](https://n26.com/en-eu/careers/positions/8436991?gh_jid=8436991) |
-| Data Director, EU | Monzo | Remote, Barcelona, Spain | 2026-10-07T08:48:42Z | confirmed | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8258208) |
+| Staff Data Scientist | Monzo | Remote, Barcelona, Spain | 2026-09-30T10:11:35Z | confirmed | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8232732) |
 | Policy Development, Safety Practices & Standards | Anthropic | US, United States | 2026-12-15T19:50:43Z | confirmed | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5511630008) |
 | Portfolio & Product Operations Senior Analyst | N26 | Berlin, Germany | 2026-12-03T13:17:34Z | confirmed | [Apply](https://n26.com/en-eu/careers/positions/8441739?gh_jid=8441739) |
-| Staff Data Scientist | Monzo | Remote, Barcelona, Spain | 2026-09-30T10:11:35Z | confirmed | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8232732) |
+| Staff Technical Program Manager, Operations | Monzo | London, United Kingdom | 2026-09-22T11:16:56Z | confirmed | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8222576) |
 | Enterprise Account Executive, Tech | Anthropic | US, United States | 2026-12-15T18:53:08Z | confirmed | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5504358008) |
 | Compliance and Prevention Associate (Complaints Management) (Fluent German) | N26 | Berlin, Germany | 2026-12-01T15:12:18Z | confirmed | [Apply](https://n26.com/en-eu/careers/positions/8433551?gh_jid=8433551) |
-| Staff Technical Program Manager, Operations | Monzo | London, United Kingdom | 2026-09-22T11:16:56Z | confirmed | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8222576) |
+| Senior Operations Manager, Complaints | Monzo | Remote, United Kingdom | 2026-12-16T12:52:38Z | likely | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8493840) |
 | Customer Program Manager, Campaigns | Anthropic | US, United States | 2026-12-15T18:50:49Z | confirmed | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5511626008) |
 | Senior Product Marketing Manager | N26 | Berlin, Germany | 2026-11-11T16:59:24Z | confirmed | [Apply](https://n26.com/en-eu/careers/positions/8364836?gh_jid=8364836) |
-| Supplier Ops Performance Manager, Vulnerable Customers | Monzo | Remote, Cardiff, United Kingdom | 2026-12-15T18:21:19Z | likely | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8488070) |
+| Compliance Advisory Manager - Investments | Monzo | Dublin, Ireland | 2026-12-16T12:39:42Z | likely | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8493925) |
 | Finance Systems Analyst, Tax | Anthropic | US, United States | 2026-12-15T16:55:33Z | confirmed | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5510796008) |
 | Senior Legal Counsel, Employment Law | N26 | Berlin, Germany | 2026-11-10T14:37:12Z | confirmed | [Apply](https://n26.com/en-eu/careers/positions/8370910?gh_jid=8370910) |
-| Compliance Oversight Manager | Monzo | Remote, Cardiff, United Kingdom | 2026-12-11T09:36:17Z | likely | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8472994) |
+| Risk and Operational Controls Lead, 6 Month Fixed Term Contract | Monzo | Remote, United Kingdom | 2026-12-16T12:29:59Z | likely | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8494043) |
 | Scaled Adoption Manager | Anthropic | US, United States | 2026-12-15T15:30:26Z | confirmed | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5510792008) |
 | Manager für Beschwerdeaudits | N26 | Berlin, Germany | 2026-11-09T07:45:54Z | confirmed | [Apply](https://n26.com/en-eu/careers/positions/8364763?gh_jid=8364763) |
-| Change Partner | Monzo | Remote, Cardiff, United Kingdom | 2026-12-09T14:20:03Z | likely | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8468562) |
+| Associate Lead Fincrime Analyst | Monzo | Remote, Cardiff, United Kingdom | 2026-12-16T12:13:35Z | likely | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8476088) |
 | Transaction Specialist | Anthropic | US, United States | 2026-12-15T15:30:02Z | confirmed | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5510789008) |
+| Complaints Compliance Manager | N26 | Berlin, Germany | 2026-10-30T14:51:55Z | confirmed | [Apply](https://n26.com/en-eu/careers/positions/8336867?gh_jid=8336867) |
 
-_Showing 40 of 54. The full catalog is `data/latest-jobs.json`._
+_Showing 40 of 50. The full catalog is `data/latest-jobs.json`._
 <!-- END OF JOB LISTINGS -->
+
 
 
 
