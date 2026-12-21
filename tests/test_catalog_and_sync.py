@@ -210,6 +210,8 @@ class SiteSyncTests(unittest.TestCase):
             self.assertIn('"addressRegion"', job_page)
             self.assertIn('"jobLocationType": "TELECOMMUTE"', job_page)
             self.assertNotIn('{% if emp %}', job_page)
+            # Without it the sitemap lists only the first job page.
+            self.assertIn("addAllPagesToCollections: true", job_page)
 
     def test_listing_schema_gains_region_and_always_has_a_schedule(self):
         from scraper.site_sync import EMPLOYMENT_OPTIONAL, INDEX_ADDRESS_OLD, _patch_jobposting
