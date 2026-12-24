@@ -37,7 +37,7 @@ See [docs/instagram-setup.md](docs/instagram-setup.md) for detailed setup instru
 <!-- START OF JOB LISTINGS -->
 # Visa sponsorship jobs
 
-Updated on 2026-12-24 11:49:24 UTC
+Updated on 2026-12-24 12:56:09 UTC
 
 - Listings: **46**
 - Sponsorship evidence confirmed: **38**
@@ -93,6 +93,7 @@ Apply links are employer or ATS URLs. Competitor boards are not used.
 
 _Showing 40 of 46. The full catalog is `data/latest-jobs.json`._
 <!-- END OF JOB LISTINGS -->
+
 
 
 
