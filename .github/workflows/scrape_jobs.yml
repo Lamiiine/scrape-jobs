@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       dry_run_social:
-        description: Preview the Telegram and LinkedIn posts in the log without sending them
+        description: Preview the Telegram, LinkedIn, and Instagram posts in the log without sending them
         type: boolean
         default: false
   schedule:
@@ -29,6 +29,9 @@ jobs:
           # the 18 Nov 2026 run died in setup-python before scrape.py started.
           python-version: "3.12"
 
+      - name: Install dependencies
+        run: pip install pillow requests
+
       - name: Run scraper and publish to visajobs.xyz
         env:
           SITE_GITHUB_TOKEN: ${{ secrets.SITE_GITHUB_TOKEN }}
@@ -40,6 +43,8 @@ jobs:
           LINKEDIN_REFRESH_TOKEN: ${{ secrets.LINKEDIN_REFRESH_TOKEN }}
           LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
           LINKEDIN_ORGANIZATION_ID: ${{ secrets.LINKEDIN_ORGANIZATION_ID }}
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
           DRY_RUN_SOCIAL: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.dry_run_social == 'true' && '1' || '0' }}
         run: python scrape.py
 
