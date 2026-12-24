@@ -1,4 +1,4 @@
-"""Post one daily digest to Telegram and to LinkedIn.
+"""Post one daily digest to Telegram, LinkedIn, and Instagram.
 
 A missing account does not fail the scrape. Roles already recorded in
 data/posted-ids.json are never sent again, and each channel gets at most
@@ -25,7 +25,7 @@ ROOT = Path(__file__).resolve().parent.parent
 POSTED_PATH = ROOT / "data" / "posted-ids.json"
 MAX_ROLES = 5
 MAX_PER_COMPANY = 2
-CHANNELS = ("telegram", "linkedin")
+CHANNELS = ("telegram", "linkedin", "instagram")
 
 TELEGRAM_HELP = """
 TELEGRAM IS NOT CONNECTED
@@ -85,6 +85,43 @@ year). A short-lived LINKEDIN_ACCESS_TOKEN secret also works, but it dies in
 about 60 days.
 """.strip()
 
+INSTAGRAM_HELP = """
+INSTAGRAM IS NOT CONNECTED
+The daily run will post carousels once these Actions secrets exist on Lamiiine/scrape-jobs:
+
+Required secrets:
+  INSTAGRAM_ACCESS_TOKEN   - Long-lived access token (60+ days)
+  INSTAGRAM_USER_ID        - Your Instagram Business/Creator account ID
+
+Account requirements:
+  - Instagram account must be a Professional account (Business or Creator)
+  - For Instagram Login: Connect your account via Instagram's native API
+  - For Facebook Login: Connect your account to a Facebook Page
+
+How to obtain credentials:
+
+Option A: Instagram Login (graph.instagram.com)
+  1. Register an app at https://developers.facebook.com/apps/
+  2. Add "Instagram" product and configure "Instagram Login"
+  3. Generate a user access token with scopes:
+     - instagram_basic
+     - instagram_content_publish
+  4. Exchange for a long-lived token (60-day expiry)
+  5. Find your Instagram User ID via /me?fields=user_id
+
+Option B: Facebook Login (graph.facebook.com)
+  1. Same app setup, but add "Facebook Login" instead
+  2. Connect your Instagram Professional account to a Facebook Page
+  3. Generate token with scopes:
+     - instagram_basic
+     - instagram_content_publish
+     - pages_show_list (to find the connected Instagram account)
+  4. Find your Instagram Business Account ID via:
+     GET /{page-id}?fields=instagram_business_account
+
+The token must be refreshed before it expires. See docs/instagram-setup.md.
+""".strip()
+
 
 def announce(
     board: list[Job],
@@ -95,6 +132,9 @@ def announce(
     ledger_path: Path | None = None,
     telegram_send=None,
     linkedin_send=None,
+    instagram_send=None,
+    instagram_slides_dir: Path | None = None,
+    instagram_get_public_url=None,
 ) -> None:
     """Send one digest per channel. Never raises; publishing should continue."""
     today = today or datetime.now(timezone.utc).date()
@@ -118,9 +158,12 @@ def announce(
     ready = {
         "telegram": telegram_send is not None or _telegram_ready(),
         "linkedin": linkedin_send is not None or _linkedin_ready(),
+        "instagram": instagram_send is not None or _instagram_ready(),
     }
     sent_any = False
-    for channel in CHANNELS:
+    text_channels = ("telegram", "linkedin")
+
+    for channel in text_channels:
         if ledger["last_post"].get(channel) == day:
             print(f"{channel}: already posted today.")
             continue
@@ -159,6 +202,42 @@ def announce(
         ledger["last_post"][channel] = day
         sent_any = True
         print(f"Posted {len(chosen)} {_roles(len(chosen))} to {channel}.")
+
+    # Instagram carousel posting
+    if ledger["last_post"].get("instagram") == day:
+        print("instagram: already posted today.")
+    else:
+        ig_chosen = _select_instagram_roles(
+            [by_id[ident] for ident in pending if ident not in _posted_set(ledger, "instagram")],
+            limit=8,
+        )
+        if not ig_chosen:
+            print("instagram: no new roles.")
+        else:
+            if dry_run:
+                result = _instagram_dry_run(ig_chosen, today, instagram_slides_dir)
+            elif not ready["instagram"]:
+                print(INSTAGRAM_HELP)
+                result = None
+            else:
+                try:
+                    result = (instagram_send or _instagram_post)(
+                        ig_chosen,
+                        today,
+                        instagram_slides_dir,
+                        instagram_get_public_url,
+                    )
+                except Exception as exc:
+                    print(f"instagram post failed: {_safe_error(exc)}")
+                    result = None
+            if result and result.get("posted"):
+                sent = _posted_set(ledger, "instagram")
+                for job in ig_chosen:
+                    sent.add(job_id(job))
+                ledger["posted"]["instagram"] = sorted(sent)
+                ledger["last_post"]["instagram"] = day
+                sent_any = True
+                print(f"Posted {len(ig_chosen)} {_roles(len(ig_chosen))} to instagram.")
 
     if dry_run:
         return
@@ -212,9 +291,9 @@ def job_id(job: Job) -> str:
 def load_ledger(path: Path | None = None) -> dict:
     path = path or POSTED_PATH
     blank = {
-        "posted": {"telegram": [], "linkedin": []},
+        "posted": {"telegram": [], "linkedin": [], "instagram": []},
         "pending": [],
-        "last_post": {"telegram": "", "linkedin": ""},
+        "last_post": {"telegram": "", "linkedin": "", "instagram": ""},
     }
     if not path.exists():
         return blank
@@ -231,11 +310,13 @@ def load_ledger(path: Path | None = None) -> dict:
         "posted": {
             "telegram": _strings(posted.get("telegram")),
             "linkedin": _strings(posted.get("linkedin")),
+            "instagram": _strings(posted.get("instagram")),
         },
         "pending": _strings(pending),
         "last_post": {
             "telegram": str(last.get("telegram") or ""),
             "linkedin": str(last.get("linkedin") or ""),
+            "instagram": str(last.get("instagram") or ""),
         },
     }
 
@@ -295,6 +376,80 @@ def _linkedin_ready() -> bool:
         and os.environ.get("LINKEDIN_CLIENT_ID", "").strip()
         and os.environ.get("LINKEDIN_CLIENT_SECRET", "").strip()
     )
+
+
+def _instagram_ready() -> bool:
+    return bool(
+        os.environ.get("INSTAGRAM_ACCESS_TOKEN", "").strip()
+        and os.environ.get("INSTAGRAM_USER_ID", "").strip()
+    )
+
+
+def _select_instagram_roles(jobs: list[Job], limit: int = 8) -> list[Job]:
+    """Select jobs for Instagram with country diversity."""
+    ranked = sorted(jobs, key=lambda j: j.posted_at or j.post_date or "", reverse=True)
+    ranked.sort(key=lambda j: is_direct(j.apply_url), reverse=True)
+    ranked.sort(key=lambda j: bool(j.salary), reverse=True)
+    ranked.sort(key=lambda j: j.sponsorship_evidence == "confirmed", reverse=True)
+
+    chosen: list[Job] = []
+    deferred: list[Job] = []
+    company_counts: dict[str, int] = {}
+
+    for job in ranked:
+        company_key = job.company.strip().lower()
+        if company_counts.get(company_key, 0) >= MAX_PER_COMPANY:
+            deferred.append(job)
+            continue
+        company_counts[company_key] = company_counts.get(company_key, 0) + 1
+        chosen.append(job)
+        if len(chosen) == limit:
+            return chosen
+
+    for job in deferred:
+        chosen.append(job)
+        if len(chosen) == limit:
+            break
+    return chosen
+
+
+def _instagram_dry_run(
+    jobs: list[Job],
+    today: date,
+    slides_dir: Path | None = None,
+) -> dict:
+    """Generate carousel slides locally without posting."""
+    from scraper.instagram import build_caption, generate_carousel_slides
+
+    slides_dir = slides_dir or ROOT / "data" / "instagram" / today.isoformat()
+    slides = generate_carousel_slides(jobs, slides_dir, today)
+    caption = build_caption(jobs, today)
+
+    print(f"DRY_RUN_SOCIAL: instagram preview only, {len(jobs)} roles, {len(slides)} slides.")
+    print(f"Slides saved to: {slides_dir}")
+    for slide in slides:
+        print(f"  {slide.path.name}: {slide.alt_text}")
+    print(f"\nCaption preview:\n{caption}\n")
+    return {"posted": False, "dry_run": True, "slides_dir": str(slides_dir), "slides": len(slides)}
+
+
+def _instagram_post(
+    jobs: list[Job],
+    today: date,
+    slides_dir: Path | None = None,
+    get_public_url=None,
+) -> dict:
+    """Generate and post carousel to Instagram."""
+    from scraper.instagram import build_caption, generate_carousel_slides, post_carousel
+
+    slides_dir = slides_dir or ROOT / "data" / "instagram" / today.isoformat()
+    slides = generate_carousel_slides(jobs, slides_dir, today)
+    caption = build_caption(jobs, today)
+
+    if get_public_url is None:
+        return {"posted": False, "error": "no-public-url-callback"}
+
+    return post_carousel(slides, caption, get_public_url)
 
 
 def _telegram(text: str, on: date) -> None:
