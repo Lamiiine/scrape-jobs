@@ -93,6 +93,7 @@
       "https://job-boards.greenhouse.io/anthropic/jobs/5515268008",
       "https://job-boards.greenhouse.io/anthropic/jobs/5515271008",
       "https://job-boards.greenhouse.io/anthropic/jobs/5516268008",
+      "https://job-boards.greenhouse.io/anthropic/jobs/5516474008",
       "https://job-boards.greenhouse.io/anthropic/jobs/5517542008",
       "https://job-boards.greenhouse.io/anthropic/jobs/5517744008",
       "https://job-boards.greenhouse.io/anthropic/jobs/5517985008",
@@ -104,6 +105,9 @@
       "https://job-boards.greenhouse.io/anthropic/jobs/5518785008",
       "https://job-boards.greenhouse.io/anthropic/jobs/5519123008",
       "https://job-boards.greenhouse.io/anthropic/jobs/5519125008",
+      "https://job-boards.greenhouse.io/anthropic/jobs/5519901008",
+      "https://job-boards.greenhouse.io/anthropic/jobs/5519906008",
+      "https://job-boards.greenhouse.io/anthropic/jobs/5519911008",
       "https://job-boards.greenhouse.io/monzo/jobs/8195253",
       "https://job-boards.greenhouse.io/monzo/jobs/8213285",
       "https://job-boards.greenhouse.io/monzo/jobs/8260843",
@@ -196,9 +200,7 @@
     "https://job-boards.greenhouse.io/monzo/jobs/8500417",
     "https://job-boards.greenhouse.io/monzo/jobs/8498522",
     "https://job-boards.greenhouse.io/monzo/jobs/8498913",
-    "https://job-boards.greenhouse.io/anthropic/jobs/5514581008",
     "https://careers.airbnb.com/positions/8501658?gh_jid=8501658",
-    "https://job-boards.greenhouse.io/anthropic/jobs/5515268008",
     "https://job-boards.greenhouse.io/anthropic/jobs/5518785008",
     "https://job-boards.greenhouse.io/anthropic/jobs/5518026008",
     "https://job-boards.greenhouse.io/anthropic/jobs/5518018008",
@@ -208,14 +210,16 @@
     "https://job-boards.greenhouse.io/anthropic/jobs/5517985008",
     "https://job-boards.greenhouse.io/anthropic/jobs/5517542008",
     "https://job-boards.greenhouse.io/anthropic/jobs/5508454008",
-    "https://job-boards.greenhouse.io/anthropic/jobs/5472099008",
-    "https://job-boards.greenhouse.io/anthropic/jobs/5516268008",
     "https://job-boards.greenhouse.io/anthropic/jobs/5519125008",
     "https://job-boards.greenhouse.io/anthropic/jobs/5519123008",
-    "https://job-boards.greenhouse.io/monzo/jobs/8405454"
+    "https://job-boards.greenhouse.io/monzo/jobs/8405454",
+    "https://job-boards.greenhouse.io/anthropic/jobs/5519901008",
+    "https://job-boards.greenhouse.io/anthropic/jobs/5519911008",
+    "https://job-boards.greenhouse.io/anthropic/jobs/5519906008",
+    "https://job-boards.greenhouse.io/anthropic/jobs/5516474008"
   ],
   "last_post": {
-    "telegram": "2026-12-25",
+    "telegram": "2026-12-27",
     "linkedin": "",
     "instagram": ""
   }
