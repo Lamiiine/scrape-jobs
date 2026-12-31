@@ -37,19 +37,20 @@ See [docs/instagram-setup.md](docs/instagram-setup.md) for detailed setup instru
 <!-- START OF JOB LISTINGS -->
 # Visa sponsorship jobs
 
-Updated on 2026-12-30 13:20:37 UTC
+Updated on 2026-12-31 13:38:53 UTC
 
-- Listings: **104**
-- Sponsorship evidence confirmed: **95**
+- Listings: **103**
+- Sponsorship evidence confirmed: **94**
 - Sponsorship evidence likely (known sponsor list): **9**
 - With a salary range: **16**
-- With relocation assistance in the posting: **53**
+- With relocation assistance in the posting: **52**
 
 Only jobs with `sponsorship_evidence` of `confirmed` or `likely` are included.
 Apply links are employer or ATS URLs. Competitor boards are not used.
 
 | Title | Company | Location | Posted | Evidence | Apply |
 |-------|---------|----------|--------|----------|-------|
+| Vendor Management Specialist | N26 | Madrid, Spain | 2026-12-31T10:49:15Z | confirmed | [Apply](https://n26.com/en-eu/careers/positions/8500585?gh_jid=8500585) |
 | Staff Software Engineer, Infrastructure | Stream | Amsterdam, North Holland, Netherlands | 2026-12-29T10:30:49Z | confirmed | [Apply](https://jobs.ashbyhq.com/stream/d86db37b-1a62-415c-91be-d7c7e5f0d36b/application) |
 | Strategic Sourcing Business Partner, Life Sciences | Anthropic | US, United States | 2026-12-28T17:08:41Z | confirmed | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5520359008) |
 | Product Manager, Platform | HUD | San Francisco, California, United States | 2026-12-24T04:05:27Z | confirmed | [Apply](https://jobs.ashbyhq.com/hud/ed3cca5d-1662-4312-9756-8cb61d63d4cf/application) |
@@ -58,7 +59,6 @@ Apply links are employer or ATS URLs. Competitor boards are not used.
 | Principal, Business Borrowing & Underwriting | Monzo | Remote, London, United Kingdom | 2026-12-21T09:17:51Z | confirmed | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8498913) |
 | Director, Silicon DFT | Graphcore | Bristol, United Kingdom | 2026-12-18T16:09:40Z | confirmed | [Apply](https://job-boards.greenhouse.io/graphcore/jobs/8458643002) |
 | Infrastructure / Platform Engineer | New Lantern | San Francisco, CA, United States | 2026-12-15T22:05:31Z | confirmed | [Apply](https://newlantern.ai/) |
-| Senior Fraud Risk Management Analyst | N26 | Berlin, Germany | 2026-12-15T15:59:17Z | confirmed | [Apply](https://n26.com/en-eu/careers/positions/8456811?gh_jid=8456811) |
 | Senior Accounts Payable Accountant | Wheely | Λευκωσία, Cyprus | 2026-12-14T16:51:10Z | confirmed | [Apply](https://boards.greenhouse.io/wheely/jobs/8234543003?gh_jid=8234543003) |
 | Site Reliability - Member of Technical Staff | Callosum | London, London, United Kingdom | 2026-12-08T10:22:35Z | confirmed | [Apply](https://jobs.ashbyhq.com/callosum/6fa6e6cd-f7be-4853-9cb5-18856d510565/application) |
 | C++ Systems Engineer | Thunder Compute | San Francisco (Onsite) | 2026-12-02T17:31:31Z | confirmed | [Apply](https://www.thundercompute.com/) |
@@ -68,31 +68,32 @@ Apply links are employer or ATS URLs. Competitor boards are not used.
 | Product ML Engineer | Photoroom | Paris, Paris, France | 2026-11-15T16:28:48Z | confirmed | [Apply](https://jobs.ashbyhq.com/photoroom/866bdfdb-a1d8-4d68-b9d1-66219f5f2d59/application) |
 | Senior Cloud Platform Engineer (Go, Kubernetes) | Mujin | Tokyo, Japan | 2026-11-10T04:50:36Z | confirmed | [Apply](https://jobs.lever.co/mujininc/21c713e9-e5b7-4267-a2b9-dd7a478941db/apply) |
 | Senior Director FP&A | Kikoff | San Francisco, CA, United States | 2026-10-22T22:26:46Z | confirmed | [Apply](https://job-boards.greenhouse.io/kikoff/jobs/4460219009) |
+| Senior Fraud Risk Management Analyst | N26 | Berlin, Germany | 2026-12-15T15:59:17Z | confirmed | [Apply](https://n26.com/en-eu/careers/positions/8456811?gh_jid=8456811) |
 | Sales Engineering Manager | Stream | Amsterdam, North Holland, Netherlands | 2026-12-08T13:42:41Z | confirmed | [Apply](https://jobs.ashbyhq.com/stream/b5dda067-19de-4d6e-b543-0d7de19adde4/application) |
 | Compute & Infrastructure Counsel, Hardware | Anthropic | US, United States | 2026-12-26T21:01:37Z | confirmed | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5519901008) |
 | Product Manager, Marketplace | HUD | San Francisco, California, United States | 2026-12-24T04:05:09Z | confirmed | [Apply](https://jobs.ashbyhq.com/hud/c7910863-f102-46df-9adb-f70afed28820/application) |
 | Senior Technical Program Manager - AV Engineering | Wayve | London, London, United Kingdom | 2026-12-17T20:39:41Z | confirmed | [Apply](https://jobs.ashbyhq.com/wayve/da57d5dc-f228-4fa3-87b1-08685205f28f/application) |
 | Legal Intern, Privacy | Airbnb | United States | 2026-12-02T01:26:51Z | confirmed | [Apply](https://careers.airbnb.com/positions/8431495?gh_jid=8431495) |
 | Senior Credit Analyst, Credit Decisioning Platform | Monzo | Remote, London, United Kingdom | 2026-12-10T11:46:01Z | confirmed | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8472795) |
-| AFC Analyst | N26 | Madrid, Spain | 2026-12-14T16:07:00Z | confirmed | [Apply](https://n26.com/en-eu/careers/positions/8473123?gh_jid=8473123) |
 | GM, Wheely for Business | Wheely | London, England, United Kingdom | 2026-11-20T10:16:58Z | confirmed | [Apply](https://boards.greenhouse.io/wheely/jobs/8210442003?gh_jid=8210442003) |
 | Senior Software Engineer - Member of Technical Staff | Callosum | London, London, United Kingdom | 2026-12-08T10:21:20Z | confirmed | [Apply](https://jobs.ashbyhq.com/callosum/5e2da532-ee3a-4eda-8b62-28fa452470a9/application) |
 | Mechanical Engineering Manager – Production Equipment | Halter | Auckland, North Island, New Zealand | 2026-11-25T20:02:50Z | confirmed | [Apply](https://jobs.ashbyhq.com/halter/335e75f6-d24e-4a1b-83c7-f0c8d9aa5469/application) |
 | Senior Backend Software Engineer (Go) | Mujin | Tokyo, Japan | 2026-11-10T04:47:38Z | confirmed | [Apply](https://jobs.lever.co/mujininc/23b45516-ff61-40de-a3ee-a4f89683be41/apply) |
 | Product Manager, Retention & Monetization | Kikoff | San Francisco, CA, United States | 2026-10-19T23:57:33Z | confirmed | [Apply](https://job-boards.greenhouse.io/kikoff/jobs/4458616009) |
+| AFC Analyst | N26 | Madrid, Spain | 2026-12-14T16:07:00Z | confirmed | [Apply](https://n26.com/en-eu/careers/positions/8473123?gh_jid=8473123) |
 | Staff Backend Engineer – Real-Time Video | Stream | Amsterdam, North Holland, Netherlands | 2026-10-27T19:08:14Z | confirmed | [Apply](https://jobs.ashbyhq.com/stream/82b37457-3d54-4f7a-8a0e-ae52c0b67362/application) |
 | Commercial Counsel, EMEA | Anthropic | IE | 2026-12-26T18:06:03Z | confirmed | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5519911008) |
 | Product Engineer | HUD | San Francisco, California, United States | 2026-12-24T04:04:00Z | confirmed | [Apply](https://jobs.ashbyhq.com/hud/efebb114-5ae0-4b19-b934-972e8fb8161f/application) |
 | Senior Software Engineer, Embedded Automotive Platforms | Wayve | Sunnyvale, California, United States | 2026-12-12T01:04:47Z | confirmed | [Apply](https://jobs.ashbyhq.com/wayve/e5138d04-38ed-41df-95fc-d3774d212419/application) |
 | Legal Intern, General Counsel | Airbnb | United States | 2026-12-01T17:12:22Z | confirmed | [Apply](https://careers.airbnb.com/positions/8431597?gh_jid=8431597) |
 | Staff Backend Engineer | Monzo | London, United Kingdom | 2026-11-25T10:51:35Z | confirmed | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8392560) |
-| Head of Cloud & AI Risk | N26 | Berlin, Germany | 2026-12-07T10:23:06Z | confirmed | [Apply](https://n26.com/en-eu/careers/positions/8456143?gh_jid=8456143) |
 | General Manager, UK | Wheely | London, England, United Kingdom | 2026-11-18T09:43:14Z | confirmed | [Apply](https://boards.greenhouse.io/wheely/jobs/8208007003?gh_jid=8208007003) |
 | Applied AI - Member of Technical Staff | Callosum | London, London, United Kingdom | 2026-11-23T17:44:00Z | confirmed | [Apply](https://jobs.ashbyhq.com/callosum/7cdca885-0571-4d1e-8c08-b5d2f6221182/application) |
 | Systems Engineer, Power and Fleet Performance | Halter | Auckland, North Island, New Zealand | 2026-11-10T00:36:35Z | confirmed | [Apply](https://jobs.ashbyhq.com/halter/39b8b9a5-35e5-428f-812e-12cd9decd23d/application) |
 
-_Showing 40 of 104. The full catalog is `data/latest-jobs.json`._
+_Showing 40 of 103. The full catalog is `data/latest-jobs.json`._
 <!-- END OF JOB LISTINGS -->
+
 
 
 
