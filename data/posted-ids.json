@@ -89,6 +89,7 @@
       "https://job-boards.greenhouse.io/anthropic/jobs/5513121008",
       "https://job-boards.greenhouse.io/anthropic/jobs/5513212008",
       "https://job-boards.greenhouse.io/anthropic/jobs/5514023008",
+      "https://job-boards.greenhouse.io/anthropic/jobs/5514304008",
       "https://job-boards.greenhouse.io/anthropic/jobs/5514581008",
       "https://job-boards.greenhouse.io/anthropic/jobs/5515203008",
       "https://job-boards.greenhouse.io/anthropic/jobs/5515268008",
@@ -145,10 +146,14 @@
       "https://job-boards.greenhouse.io/monzo/jobs/8498522",
       "https://job-boards.greenhouse.io/monzo/jobs/8498913",
       "https://job-boards.greenhouse.io/monzo/jobs/8500417",
+      "https://jobs.ashbyhq.com/callosum/6fa6e6cd-f7be-4853-9cb5-18856d510565/application",
       "https://jobs.ashbyhq.com/hud/c7910863-f102-46df-9adb-f70afed28820/application",
       "https://jobs.ashbyhq.com/hud/ed3cca5d-1662-4312-9756-8cb61d63d4cf/application",
       "https://jobs.ashbyhq.com/hud/efebb114-5ae0-4b19-b934-972e8fb8161f/application",
+      "https://jobs.ashbyhq.com/stream/b5dda067-19de-4d6e-b543-0d7de19adde4/application",
       "https://jobs.ashbyhq.com/stream/d86db37b-1a62-415c-91be-d7c7e5f0d36b/application",
+      "https://jobs.ashbyhq.com/wayve/235cf33e-48ae-45f2-b0a8-7580912d329a/application",
+      "https://jobs.ashbyhq.com/wayve/6e64fd52-6f14-4d73-8d8a-0a31d7ad1f31/application",
       "https://jobs.ashbyhq.com/wayve/729822bd-d787-4010-bd4d-f662fdfed8eb/application",
       "https://jobs.ashbyhq.com/wayve/da57d5dc-f228-4fa3-87b1-08685205f28f/application",
       "https://jobs.ashbyhq.com/wayve/e5138d04-38ed-41df-95fc-d3774d212419/application",
@@ -216,7 +221,6 @@
     "https://job-boards.greenhouse.io/anthropic/jobs/5518008008",
     "https://job-boards.greenhouse.io/anthropic/jobs/5518005008",
     "https://job-boards.greenhouse.io/anthropic/jobs/5517985008",
-    "https://job-boards.greenhouse.io/anthropic/jobs/5517542008",
     "https://job-boards.greenhouse.io/anthropic/jobs/5519125008",
     "https://job-boards.greenhouse.io/anthropic/jobs/5519123008",
     "https://job-boards.greenhouse.io/monzo/jobs/8405454",
@@ -286,10 +290,11 @@
     "https://jobs.ashbyhq.com/hud/8dc43ee3-21ad-42ba-8cf9-34fdeecfcf58/application",
     "https://jobs.ashbyhq.com/wayve/aa533a2a-5875-48cf-a44b-ed615b47dc69/application",
     "https://job-boards.greenhouse.io/monzo/jobs/8468562",
-    "https://n26.com/en-eu/careers/positions/8500585?gh_jid=8500585"
+    "https://n26.com/en-eu/careers/positions/8500585?gh_jid=8500585",
+    "https://job-boards.greenhouse.io/anthropic/jobs/5514304008"
   ],
   "last_post": {
-    "telegram": "2026-12-31",
+    "telegram": "2027-01-01",
     "linkedin": "",
     "instagram": ""
   }

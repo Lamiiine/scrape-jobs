@@ -37,7 +37,7 @@ See [docs/instagram-setup.md](docs/instagram-setup.md) for detailed setup instru
 <!-- START OF JOB LISTINGS -->
 # Visa sponsorship jobs
 
-Updated on 2026-12-31 13:38:53 UTC
+Updated on 2027-01-01 14:07:43 UTC
 
 - Listings: **103**
 - Sponsorship evidence confirmed: **94**
@@ -50,9 +50,9 @@ Apply links are employer or ATS URLs. Competitor boards are not used.
 
 | Title | Company | Location | Posted | Evidence | Apply |
 |-------|---------|----------|--------|----------|-------|
+| SOX Lead, Technical Accounting | Anthropic | US, United States | 2026-12-31T20:08:36Z | confirmed | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5514304008) |
 | Vendor Management Specialist | N26 | Madrid, Spain | 2026-12-31T10:49:15Z | confirmed | [Apply](https://n26.com/en-eu/careers/positions/8500585?gh_jid=8500585) |
 | Staff Software Engineer, Infrastructure | Stream | Amsterdam, North Holland, Netherlands | 2026-12-29T10:30:49Z | confirmed | [Apply](https://jobs.ashbyhq.com/stream/d86db37b-1a62-415c-91be-d7c7e5f0d36b/application) |
-| Strategic Sourcing Business Partner, Life Sciences | Anthropic | US, United States | 2026-12-28T17:08:41Z | confirmed | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5520359008) |
 | Product Manager, Platform | HUD | San Francisco, California, United States | 2026-12-24T04:05:27Z | confirmed | [Apply](https://jobs.ashbyhq.com/hud/ed3cca5d-1662-4312-9756-8cb61d63d4cf/application) |
 | Engineering Manager, Model Development Platform | Wayve | London, London, United Kingdom | 2026-12-23T16:49:00Z | confirmed | [Apply](https://jobs.ashbyhq.com/wayve/729822bd-d787-4010-bd4d-f662fdfed8eb/application) |
 | Legal Intern, Policy | Airbnb | United States | 2026-12-21T23:15:48Z | confirmed | [Apply](https://careers.airbnb.com/positions/8501658?gh_jid=8501658) |
@@ -68,9 +68,9 @@ Apply links are employer or ATS URLs. Competitor boards are not used.
 | Product ML Engineer | Photoroom | Paris, Paris, France | 2026-11-15T16:28:48Z | confirmed | [Apply](https://jobs.ashbyhq.com/photoroom/866bdfdb-a1d8-4d68-b9d1-66219f5f2d59/application) |
 | Senior Cloud Platform Engineer (Go, Kubernetes) | Mujin | Tokyo, Japan | 2026-11-10T04:50:36Z | confirmed | [Apply](https://jobs.lever.co/mujininc/21c713e9-e5b7-4267-a2b9-dd7a478941db/apply) |
 | Senior Director FP&A | Kikoff | San Francisco, CA, United States | 2026-10-22T22:26:46Z | confirmed | [Apply](https://job-boards.greenhouse.io/kikoff/jobs/4460219009) |
+| Strategic Sourcing Business Partner, Life Sciences | Anthropic | US, United States | 2026-12-28T17:08:41Z | confirmed | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5520359008) |
 | Senior Fraud Risk Management Analyst | N26 | Berlin, Germany | 2026-12-15T15:59:17Z | confirmed | [Apply](https://n26.com/en-eu/careers/positions/8456811?gh_jid=8456811) |
 | Sales Engineering Manager | Stream | Amsterdam, North Holland, Netherlands | 2026-12-08T13:42:41Z | confirmed | [Apply](https://jobs.ashbyhq.com/stream/b5dda067-19de-4d6e-b543-0d7de19adde4/application) |
-| Compute & Infrastructure Counsel, Hardware | Anthropic | US, United States | 2026-12-26T21:01:37Z | confirmed | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5519901008) |
 | Product Manager, Marketplace | HUD | San Francisco, California, United States | 2026-12-24T04:05:09Z | confirmed | [Apply](https://jobs.ashbyhq.com/hud/c7910863-f102-46df-9adb-f70afed28820/application) |
 | Senior Technical Program Manager - AV Engineering | Wayve | London, London, United Kingdom | 2026-12-17T20:39:41Z | confirmed | [Apply](https://jobs.ashbyhq.com/wayve/da57d5dc-f228-4fa3-87b1-08685205f28f/application) |
 | Legal Intern, Privacy | Airbnb | United States | 2026-12-02T01:26:51Z | confirmed | [Apply](https://careers.airbnb.com/positions/8431495?gh_jid=8431495) |
@@ -80,9 +80,9 @@ Apply links are employer or ATS URLs. Competitor boards are not used.
 | Mechanical Engineering Manager – Production Equipment | Halter | Auckland, North Island, New Zealand | 2026-11-25T20:02:50Z | confirmed | [Apply](https://jobs.ashbyhq.com/halter/335e75f6-d24e-4a1b-83c7-f0c8d9aa5469/application) |
 | Senior Backend Software Engineer (Go) | Mujin | Tokyo, Japan | 2026-11-10T04:47:38Z | confirmed | [Apply](https://jobs.lever.co/mujininc/23b45516-ff61-40de-a3ee-a4f89683be41/apply) |
 | Product Manager, Retention & Monetization | Kikoff | San Francisco, CA, United States | 2026-10-19T23:57:33Z | confirmed | [Apply](https://job-boards.greenhouse.io/kikoff/jobs/4458616009) |
+| Compute & Infrastructure Counsel, Hardware | Anthropic | US, United States | 2026-12-26T21:01:37Z | confirmed | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5519901008) |
 | AFC Analyst | N26 | Madrid, Spain | 2026-12-14T16:07:00Z | confirmed | [Apply](https://n26.com/en-eu/careers/positions/8473123?gh_jid=8473123) |
 | Staff Backend Engineer – Real-Time Video | Stream | Amsterdam, North Holland, Netherlands | 2026-10-27T19:08:14Z | confirmed | [Apply](https://jobs.ashbyhq.com/stream/82b37457-3d54-4f7a-8a0e-ae52c0b67362/application) |
-| Commercial Counsel, EMEA | Anthropic | IE | 2026-12-26T18:06:03Z | confirmed | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5519911008) |
 | Product Engineer | HUD | San Francisco, California, United States | 2026-12-24T04:04:00Z | confirmed | [Apply](https://jobs.ashbyhq.com/hud/efebb114-5ae0-4b19-b934-972e8fb8161f/application) |
 | Senior Software Engineer, Embedded Automotive Platforms | Wayve | Sunnyvale, California, United States | 2026-12-12T01:04:47Z | confirmed | [Apply](https://jobs.ashbyhq.com/wayve/e5138d04-38ed-41df-95fc-d3774d212419/application) |
 | Legal Intern, General Counsel | Airbnb | United States | 2026-12-01T17:12:22Z | confirmed | [Apply](https://careers.airbnb.com/positions/8431597?gh_jid=8431597) |
@@ -93,6 +93,7 @@ Apply links are employer or ATS URLs. Competitor boards are not used.
 
 _Showing 40 of 103. The full catalog is `data/latest-jobs.json`._
 <!-- END OF JOB LISTINGS -->
+
 
 
 
